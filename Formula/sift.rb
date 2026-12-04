@@ -1,21 +1,21 @@
 class Sift < Formula
   desc "Match music against MusicBrainz, tag it, and file it into a library"
   homepage "https://github.com/radiosilence/sift"
-  version "0.15.0"
+  version "0.16.0"
   license "MIT"
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/radiosilence/sift/releases/download/v0.15.0/sift-macos-arm64.tar.gz"
-    sha256 "2f66d194cb0439926f72b4b5c28023aab70cf234326d997ad5218e53d136e09a"
+    url "https://github.com/radiosilence/sift/releases/download/v0.16.0/sift-macos-arm64.tar.gz"
+    sha256 "022450b420168fd9fcf759cb2894628aadc20f5749ffd615b7f1d16285171e09"
   end
   on_linux do
     on_arm do
-      url "https://github.com/radiosilence/sift/releases/download/v0.15.0/sift-linux-arm64.tar.gz"
-      sha256 "8922ea4b3a726882fee3d1a161453a6df058e4bad3d6aeffde59a88cb02c67ac"
+      url "https://github.com/radiosilence/sift/releases/download/v0.16.0/sift-linux-arm64.tar.gz"
+      sha256 "9ec96e6dabd0e786eeac41403dd0df86b02c3d8ad75f67f008555e296d621a82"
     end
     on_intel do
-      url "https://github.com/radiosilence/sift/releases/download/v0.15.0/sift-linux-x86_64.tar.gz"
-      sha256 "2b1dde4bf308ceb73fdbfc51cf8ec73ea265b34affb5c2ecea64f6b1bae73a8a"
+      url "https://github.com/radiosilence/sift/releases/download/v0.16.0/sift-linux-x86_64.tar.gz"
+      sha256 "9d9bbb3c8609a115519d008ff72b4310bb592859f46b73cc798937cbd4959c1f"
     end
   end
   def install
