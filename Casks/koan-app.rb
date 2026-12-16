@@ -1,6 +1,6 @@
 cask "koan-app" do
-  version "0.78.0"
-  sha256 "45ef8e4803ac1e2bd03e4a868c468449ad5cbcdc79b0cbec1ddd2191a9327da0"
+  version "0.79.0"
+  sha256 "56b27abe8c1ce2a470b52ef642bc7d4af27a0965ad737f6476e0dcaa67abf488"
 
   url "https://github.com/radiosilence/koan/releases/download/v#{version}/Koan.dmg"
   name "koan"
@@ -10,6 +10,7 @@ cask "koan-app" do
   # The app replaces itself with each release, so `brew upgrade`
   # leaves it alone unless asked with --greedy.
   auto_updates true
+  conflicts_with cask: "koan-app@main"
   depends_on macos: :tahoe
 
   app "kōan.app"
