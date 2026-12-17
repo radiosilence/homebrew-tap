@@ -1,6 +1,6 @@
 cask "dither" do
-  version "0.21.0"
-  sha256 "0b6b19f3295e48174b08828d45d13102d363584ebb1fff4daa8ff787cd4098cf"
+  version "0.22.0"
+  sha256 "f2f04439c12f4ba9e4fcdb13e66fb3723310b841eb8f8f44a90ab1926b9b6e72"
 
   url "https://github.com/radiosilence/dither/releases/download/v#{version}/Dither.dmg"
   name "dither"
@@ -8,7 +8,6 @@ cask "dither" do
   homepage "https://github.com/radiosilence/dither"
 
   auto_updates true
-  conflicts_with cask: "dither@main"
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
