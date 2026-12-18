@@ -1,13 +1,15 @@
 cask "sbr" do
-  version "0.16.0"
-  sha256 "7688b06ecae1cd287ff0a6001141b054a5aa00b067869ffb21f92f50cb8bc2e5"
+  version "0.17.0"
+  sha256 "7c52f343e8ee19b225fe840da11424513545990a12e1e8d10884b24ce0b9af28"
 
   url "https://github.com/radiosilence/sbr/releases/download/v#{version}/sbr-#{version}.dmg"
   name "sbr"
   desc "Proxy client compatible with sing-box configurations"
   homepage "https://sbr.blit.cc"
 
-  conflicts_with cask: "sbr@main"
+  # The app replaces itself with each release, so `brew upgrade`
+  # leaves it alone unless asked with --greedy.
+  auto_updates true
   depends_on macos: :tahoe
 
   app "sbr.app"
