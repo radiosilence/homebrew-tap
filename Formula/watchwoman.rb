@@ -1,22 +1,22 @@
 class Watchwoman < Formula
   desc "Drop-in watchman replacement that doesn't eat your RAM"
   homepage "https://github.com/radiosilence/watchwoman"
-  version "0.8.6"
+  version "0.8.7"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/radiosilence/watchwoman/releases/download/v0.8.6/watchwoman-0.8.6-aarch64-apple-darwin.tar.gz"
-    sha256 "6a5fe1fe853a1d2a8e8997e644d36ef4fb4bb2a8c7f4567985d72f20fd500bf2"
+    url "https://github.com/radiosilence/watchwoman/releases/download/v0.8.7/watchwoman-0.8.7-aarch64-apple-darwin.tar.gz"
+    sha256 "b75ad74c58d70ee1b74f1f629c49b086e086f26dca97762fa992fa9a34a015a9"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/radiosilence/watchwoman/releases/download/v0.8.6/watchwoman-0.8.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d120580443ee50079dab08bcc4cf85b1da982bf71f2b5845e4fb3c3a239b338a"
+      url "https://github.com/radiosilence/watchwoman/releases/download/v0.8.7/watchwoman-0.8.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e814a5132b1124e05b8a167f9ecd4d28b6df9fdff392582cf79b997558317ea2"
     else
-      url "https://github.com/radiosilence/watchwoman/releases/download/v0.8.6/watchwoman-0.8.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0883929c9c384e67f6656ce8b437a98984a9ca1a36703e300bfc5cfb831f6df3"
+      url "https://github.com/radiosilence/watchwoman/releases/download/v0.8.7/watchwoman-0.8.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6c6c16ae547c51ac34b4cf0bef85d37b97b92b7bc0342eed66d2c492c1899891"
     end
   end
 
