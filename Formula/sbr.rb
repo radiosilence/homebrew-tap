@@ -1,25 +1,25 @@
 class Sbr < Formula
   desc "Proxy compatible with sing-box configurations"
   homepage "https://sbr.blit.cc"
-  version "0.17.0"
+  version "0.17.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/radiosilence/sbr/releases/download/v0.17.0/sbr-macos-arm64.tar.gz"
-      sha256 "50c3d5a14215be83ce109a98d7925d556bf768cf64f2c60acc72d4b9cfe10f02"
+      url "https://github.com/radiosilence/sbr/releases/download/v0.17.1/sbr-macos-arm64.tar.gz"
+      sha256 "050fbbc6a18811f236f29ff5f5e81a9111cd2c856113ac85ad3228e1083a473a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/radiosilence/sbr/releases/download/v0.17.0/sbr-linux-arm64.tar.gz"
-      sha256 "3706028ba96fe45b99575d110c8f66a8964a3da1d6cbf28a3ebec15ef9a2f3ab"
+      url "https://github.com/radiosilence/sbr/releases/download/v0.17.1/sbr-linux-arm64.tar.gz"
+      sha256 "ceb0b2b346c04dce8ade76fd43fd60dde6a527b1ab8bd4be785511140a78c319"
     end
     on_intel do
-      url "https://github.com/radiosilence/sbr/releases/download/v0.17.0/sbr-linux-x86_64.tar.gz"
-      sha256 "7ea59212e1f92d6660594abe0913fcf2dc42a10016dc73734727b8fd38b8b2d6"
+      url "https://github.com/radiosilence/sbr/releases/download/v0.17.1/sbr-linux-x86_64.tar.gz"
+      sha256 "a1c0b803a63bf0aa6bd0afd5588f5e1a4f14dac1993136d4d9e8feea755ddecc"
     end
   end
 
