@@ -1,6 +1,6 @@
 cask "koan-app" do
-  version "0.86.3"
-  sha256 "e37c146ff22e871f7cd930d0f873f04ee2722eb198a12de4680400fd70955c1c"
+  version "0.87.0"
+  sha256 "d3e85209357c9c11b4db3c8c46a00fe0813c81e2e861dbe9c57137f2faacd794"
 
   url "https://github.com/radiosilence/koan/releases/download/v#{version}/Koan.dmg"
   name "koan"
