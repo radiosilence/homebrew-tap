@@ -1,3 +1,4 @@
 {
-  "bash-lsp": "bash-ls-rs"
+  "bash-lsp": "bash-ls-rs",
+  "pkl-ls-rs": "pkls"
 }
