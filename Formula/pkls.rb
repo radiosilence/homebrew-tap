@@ -1,30 +1,31 @@
 class Pkls < Formula
   desc "Language server for Pkl"
   homepage "https://github.com/radiosilence/pkls"
-  version "0.1.1"
+  version "0.2.1"
   license all_of: ["MIT", "Apache-2.0"]
   on_macos do
     on_arm do
-      url "https://github.com/radiosilence/pkls/releases/download/v0.1.1/pkls-aarch64-apple-darwin.tar.gz"
-      sha256 "3232f617e19325bf5a21fcbc74585e340fdee78e9e9a6fa79e57dd99e5c02cb1"
+      url "https://github.com/radiosilence/pkls/releases/download/v0.2.1/pkls-aarch64-apple-darwin.tar.gz"
+      sha256 "ba43519298919199a2334509cc687b105c34970675ba49369543109595734536"
     end
     on_intel do
-      url "https://github.com/radiosilence/pkls/releases/download/v0.1.1/pkls-x86_64-apple-darwin.tar.gz"
-      sha256 "f1b2347926841546455a741b2a54bf529f4e6ac188123febed3731e58fcf74d1"
+      url "https://github.com/radiosilence/pkls/releases/download/v0.2.1/pkls-x86_64-apple-darwin.tar.gz"
+      sha256 "5762449fe96ec5319e22741408d5f57a309569f38dcd50cd0d131ee7ef65f8ed"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/radiosilence/pkls/releases/download/v0.1.1/pkls-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2f6c9df83666ac24b9ec7f070716fdbc2e145cf7ef9565e9c84c304fc4e8aaca"
+      url "https://github.com/radiosilence/pkls/releases/download/v0.2.1/pkls-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "910231c41d5599ee661fec505502995260f71b00a0aa7b709ff4a70f7b3dd674"
     end
     on_intel do
-      url "https://github.com/radiosilence/pkls/releases/download/v0.1.1/pkls-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7df0467be8beb985d086edb3a6de8a86d29d7b80fb4550e62eab25c480add9c1"
+      url "https://github.com/radiosilence/pkls/releases/download/v0.2.1/pkls-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3747687e2be3e2a2ae75fab9f52944c1811946c6a551b638b20c4bc58d861c4a"
     end
   end
   def install
     bin.install "pkls"
+    generate_completions_from_executable(bin/"pkls", "completions")
   end
   test do
     assert_match version.to_s, shell_output("#{bin}/pkls --version")
