@@ -1,28 +1,28 @@
 class BashLsRs < Formula
   desc "Language server for bash, with ShellCheck and shfmt"
   homepage "https://github.com/radiosilence/bash-ls-rs"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
   depends_on "shellcheck" => :recommended
   depends_on "shfmt" => :recommended
   on_macos do
     on_arm do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.2.1/bash-ls-rs-aarch64-apple-darwin.tar.gz"
-      sha256 "dd955d7730296a07e37c3adc5c5fb85303d04b5ed518ff5290968c897c202665"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.2.2/bash-ls-rs-aarch64-apple-darwin.tar.gz"
+      sha256 "1afd702a84c55e10073fb7248621d07bd4f94c2c4aeb04782e0d93c7cef81aa8"
     end
     on_intel do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.2.1/bash-ls-rs-x86_64-apple-darwin.tar.gz"
-      sha256 "431983ae669b13bc46acdcbb37788a65cf6cf41e3703f4a046874509716070db"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.2.2/bash-ls-rs-x86_64-apple-darwin.tar.gz"
+      sha256 "50b525d2c2b45da69f64ea0ee8c8ac4a7529384b1c3c87e9c035786a5659ab64"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.2.1/bash-ls-rs-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2de1d1bf7279ab5bfa9ce7fac3519fc276379083a14b6b2a7f256f0724b47461"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.2.2/bash-ls-rs-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "66e8b83618ed9823ae6bddcac1a0fac39c122ea416b9cd9b9fafe4cf27fd6e14"
     end
     on_intel do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.2.1/bash-ls-rs-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5c73a1c68afaf16f9895d36dad48dadb81807f37b7acc5f759b297b74fd00350"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.2.2/bash-ls-rs-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "68095c8769af01f73ea86abde9327467ea7904ce5e95081d722a290ab34155cc"
     end
   end
   def install
