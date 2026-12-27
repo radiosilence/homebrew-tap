@@ -1,6 +1,6 @@
 cask "sbr" do
-  version "0.17.1"
-  sha256 "f2e869f58e7a2c9587a67476506e3e7e36722b69c77ea7517b5a15687a09f3a0"
+  version "0.17.2"
+  sha256 "2a9c512f316d23c4db4e74ff7ba3cc1465bc998d7b1f9cce00a409ce94e62517"
 
   url "https://github.com/radiosilence/sbr/releases/download/v#{version}/sbr-#{version}.dmg"
   name "sbr"
