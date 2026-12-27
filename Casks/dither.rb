@@ -1,6 +1,6 @@
 cask "dither" do
-  version "0.34.2"
-  sha256 "c10ad461a693fd580999e625ebe13dbdd9c6ca3b8f22ba9c51fd3c99a82b2f6b"
+  version "0.34.3"
+  sha256 "dc06770c179ba3c91281b701ada7c99acaa141a1f83dd63da01e924f0f04bfc2"
 
   url "https://github.com/radiosilence/dither/releases/download/v#{version}/Dither.dmg"
   name "dïther"
