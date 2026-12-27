@@ -1,28 +1,28 @@
 class BashLsRs < Formula
   desc "Language server for bash, with ShellCheck and shfmt"
   homepage "https://github.com/radiosilence/bash-ls-rs"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
   depends_on "shellcheck" => :recommended
   depends_on "shfmt" => :recommended
   on_macos do
     on_arm do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.0/bash-ls-rs-aarch64-apple-darwin.tar.gz"
-      sha256 "2b96d08b5cc3b62c6e8c1c70c4d6bcfc305e5de057a66e9584447e03f17b08ca"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.1/bash-ls-rs-aarch64-apple-darwin.tar.gz"
+      sha256 "f54722a2c15b1dfcfe9fdb6af28c9d5218338f7987dc96724e9924e774dcfc2c"
     end
     on_intel do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.0/bash-ls-rs-x86_64-apple-darwin.tar.gz"
-      sha256 "4687531ec32f561af8a7a083af432a671854cdc9c9adca147305fd81e26f4de4"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.1/bash-ls-rs-x86_64-apple-darwin.tar.gz"
+      sha256 "dc48ad4cd357ad1fe16d8218bb1863d4505b827f50a097463fa95dbae8431291"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.0/bash-ls-rs-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5993f79e1272067bf584c68f2154e8529fae5bd8b675cb5b9dc99b61680783fd"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.1/bash-ls-rs-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2f011b2068c8ab77ac6681b6653e222585cfeceb1aac1b2cc76ab4305ec4c1f4"
     end
     on_intel do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.0/bash-ls-rs-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6b97073f4ec01ae21d9ceeefa9f9c2ef464649bea7cdb6cc820ac5f71ae057e5"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.1/bash-ls-rs-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "02cefb212e8fd23e45505ec0c59e990a8b4dc4eb899ec1d95341272cfbfd6fa9"
     end
   end
   def install
