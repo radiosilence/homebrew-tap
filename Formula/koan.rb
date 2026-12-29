@@ -1,10 +1,10 @@
 class Koan < Formula
   desc "Bit-perfect music player with TUI, gapless playback, and Subsonic support"
   homepage "https://github.com/radiosilence/koan"
-  version "0.88.2"
+  version "0.89.0"
   license "MIT"
   url "https://github.com/radiosilence/koan/releases/download/v#{version}/koan-macos-arm64.tar.gz"
-  sha256 "283dcdae9061457942580de0233ef1d533d2ed7a80b367c812fc21ade3093bdb"
+  sha256 "be0db83f577a06d965633a9d210e5c6d2578a44770a345ff469af8318bd39f3d"
   depends_on arch: :arm64
   def install
     bin.install "koan"
