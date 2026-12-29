@@ -1,26 +1,26 @@
 class Pkls < Formula
   desc "Language server for Pkl"
   homepage "https://github.com/radiosilence/pkls"
-  version "0.2.3"
+  version "0.2.4"
   license all_of: ["MIT", "Apache-2.0"]
   on_macos do
     on_arm do
-      url "https://github.com/radiosilence/pkls/releases/download/v0.2.3/pkls-aarch64-apple-darwin.tar.gz"
-      sha256 "d61b6ca792eeb2bb54ff3eb06615ac2c10ab4d9d5dfb6c387ac7962a02ac5513"
+      url "https://github.com/radiosilence/pkls/releases/download/v0.2.4/pkls-aarch64-apple-darwin.tar.gz"
+      sha256 "89f281eb07632417099d70a976843b547d2af5b936570624ad46ec85cc42f2d6"
     end
     on_intel do
-      url "https://github.com/radiosilence/pkls/releases/download/v0.2.3/pkls-x86_64-apple-darwin.tar.gz"
-      sha256 "15ef1dbbd4fc9f911197166a35971dc34f18cd26291e56c7b83fa2687232b593"
+      url "https://github.com/radiosilence/pkls/releases/download/v0.2.4/pkls-x86_64-apple-darwin.tar.gz"
+      sha256 "277f182ac4ebb5549833f49b84504606340c1f40aa1cad4346876c35a1377427"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/radiosilence/pkls/releases/download/v0.2.3/pkls-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3bbd6a0e06e6f064436f0c11b61650eae86edafb1b2f72099fc27bd9710c2f71"
+      url "https://github.com/radiosilence/pkls/releases/download/v0.2.4/pkls-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b4c0f0e45ff04e2b041d47830227a1790c289d443f7941aa20f292fc5c4e4770"
     end
     on_intel do
-      url "https://github.com/radiosilence/pkls/releases/download/v0.2.3/pkls-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b35c183c254e3cd2fb4445161c928cb161e49d00f05093c6c1ce54fa4cb1554d"
+      url "https://github.com/radiosilence/pkls/releases/download/v0.2.4/pkls-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "77cac1b11d8c2e0dd56746d925fe3eeccfb3d74c07e3611b2675842c88732edd"
     end
   end
   def install
