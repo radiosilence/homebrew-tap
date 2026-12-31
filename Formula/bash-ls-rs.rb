@@ -1,28 +1,28 @@
 class BashLsRs < Formula
   desc "Language server for bash, with ShellCheck and shfmt"
   homepage "https://github.com/radiosilence/bash-ls-rs"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
   depends_on "shellcheck" => :recommended
   depends_on "shfmt" => :recommended
   on_macos do
     on_arm do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.1/bash-ls-rs-aarch64-apple-darwin.tar.gz"
-      sha256 "f54722a2c15b1dfcfe9fdb6af28c9d5218338f7987dc96724e9924e774dcfc2c"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.2/bash-ls-rs-aarch64-apple-darwin.tar.gz"
+      sha256 "604f4f4aacbe17f28c186e09b73d90044be5afa4a3dafd359676213ae0cb59d1"
     end
     on_intel do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.1/bash-ls-rs-x86_64-apple-darwin.tar.gz"
-      sha256 "dc48ad4cd357ad1fe16d8218bb1863d4505b827f50a097463fa95dbae8431291"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.2/bash-ls-rs-x86_64-apple-darwin.tar.gz"
+      sha256 "c008f76f4e5e6f56aa772719880e525ff4c9a92838e5770b4dbfbef6bc233910"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.1/bash-ls-rs-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2f011b2068c8ab77ac6681b6653e222585cfeceb1aac1b2cc76ab4305ec4c1f4"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.2/bash-ls-rs-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cb4c4fff075d722d3036675328910efa25ab8d9f73048e10b6c8f06a8a532a1f"
     end
     on_intel do
-      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.1/bash-ls-rs-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "02cefb212e8fd23e45505ec0c59e990a8b4dc4eb899ec1d95341272cfbfd6fa9"
+      url "https://github.com/radiosilence/bash-ls-rs/releases/download/v0.4.2/bash-ls-rs-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8be477f4cfea10d851cfb278c89882de4ea9cbe72878442a177d348731b084e4"
     end
   end
   def install
