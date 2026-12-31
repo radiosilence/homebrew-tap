@@ -1,6 +1,6 @@
 cask "photowalker" do
-  version "0.2.1"
-  sha256 "487799dfea84c14d6bf602d8765a39973617c69887265fd13815082a78a154da"
+  version "0.2.2"
+  sha256 "0fa6d2d7f5815850ef0b172b82ef2793f546150fc6d3c9057c659fbbafad9368"
 
   url "https://github.com/radiosilence/photowalker/releases/download/v#{version}/Photowalker.dmg"
   name "photowalker"
